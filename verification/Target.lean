@@ -1,10 +1,16 @@
-import Goldberg.OriginalConclusion
+import Goldberg
 
 -- The constants below must inhabit the stated types without arguments.
 example : Goldberg.GoldbergConjecture := Goldberg.goldberg_second_constant
 example : Goldberg.A₂ = Goldberg.μ₂ := Goldberg.A₂_eq_μ₂
 
 namespace Goldberg
+
+example : (∃ U, Barrier.DirichletData U) ∧
+    ∀ U, Barrier.DirichletData U →
+      A₂ = Real.tan (Real.pi / 4 * (1 - U Barrier.rootTwo)) :=
+  A₂_harmonic_formula
+
 open DefinitionReview
 
 example : IsLeast {r : ℝ | ∃ f, F₂ f ∧ MaxRadius f r} μ₂ :=
