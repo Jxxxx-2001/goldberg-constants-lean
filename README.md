@@ -2,6 +2,10 @@
 
 **Xiang Ji**
 
+Project affiliation: Intelligent Information Processing Laboratory, Beijing University of Posts and Telecommunications (北京邮电大学 智能信息处理实验室).
+
+**Initial Lean formalization commit: 2026-12-21 · [ad7a781](https://github.com/Jxxxx-2001/goldberg-constants-lean/commit/ad7a781e7aaec5e9baef6fdea9ce0beb978dfbab).**
+
 English · [中文](README.zh-CN.md) · [Main theorems](Goldberg/SecondConstant.lean) · [Statement checks](verification/Target.lean)
 
 Let $`f`$ be holomorphic on the open unit disk. Its zeros satisfy $`f(z)=0`$ and its **1-points** satisfy $`f(z)=1`$. Suppose both counts, taken with multiplicity, are finite, positive and unequal. How small can a disk centered at the origin be if it must contain all these points?

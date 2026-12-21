@@ -2,6 +2,10 @@
 
 **Xiang Ji**
 
+项目所属单位：北京邮电大学智能信息处理实验室（Intelligent Information Processing Laboratory, Beijing University of Posts and Telecommunications）。
+
+**Lean 形式化首次提交：2026-12-21 · [ad7a781](https://github.com/Jxxxx-2001/goldberg-constants-lean/commit/ad7a781e7aaec5e9baef6fdea9ce0beb978dfbab)。**
+
 [English](README.md) · 中文 · [主要定理](Goldberg/SecondConstant.lean) · [命题核对](verification/Target.lean)
 
 设 $`f`$ 在开单位圆盘上全纯。它的零点满足 $`f(z)=0`$，**1 点**满足 $`f(z)=1`$。若两类点的总重数均为有限正整数且互不相等，以原点为圆心的圆盘至少需要多大半径才能包含所有这些点？

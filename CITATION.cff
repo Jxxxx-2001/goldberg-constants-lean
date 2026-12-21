@@ -5,5 +5,6 @@ type: software
 authors:
   - family-names: Ji
     given-names: Xiang
+    affiliation: "Intelligent Information Processing Laboratory, Beijing University of Posts and Telecommunications"
 repository-code: "https://github.com/Jxxxx-2001/goldberg-constants-lean"
 license: Apache-2.0
