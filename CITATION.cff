@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this Lean formalization and include the Git commit used for verification."
+title: "The Second Goldberg Constant"
+type: software
+authors:
+  - family-names: Ji
+    given-names: Xiang
+repository-code: "https://github.com/Jxxxx-2001/goldberg-constants-lean"
+license: Apache-2.0

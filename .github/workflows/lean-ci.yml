@@ -1,0 +1,32 @@
+name: Lean verification
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Build Goldberg
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          auto-config: "false"
+          build: "true"
+          build-args: Goldberg
+          use-mathlib-cache: "true"
+          use-github-cache: "false"
+      - name: Check theorem statements
+        run: lake env lean verification/Target.lean
+      - name: Check axiom dependencies
+        run: lake env lean verification/AllAxioms.lean
