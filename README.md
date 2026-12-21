@@ -68,8 +68,6 @@ To define $`U`$, write $`z=x+iy`$. The domain $`Q`$ is the open vertical strip $
 0\lt x\lt 2,\qquad x^2+y^2\gt x.
 ```
 
-<p align="center"><img src="docs/dirichlet-domain.svg" alt="The shaded domain Q, the boundary values of U and the point √2" width="620"></p>
-
 The function $`U`$ is harmonic on $`Q`$, takes values in $`[0,1]`$ and extends continuously to the following boundary pieces.
 
 - $`U=0`$ on the imaginary axis $`x=0`$, except at the origin.

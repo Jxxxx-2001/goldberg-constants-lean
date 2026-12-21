@@ -68,8 +68,6 @@ A_2=\mu=\tan\!\left(\frac{\pi}{4}\bigl(1-U(\sqrt{2})\bigr)\right).
 0\lt x\lt 2,\qquad x^2+y^2\gt x.
 ```
 
-<p align="center"><img src="docs/dirichlet-domain.svg" alt="阴影区域 Q、函数 U 的边界值及求值点 √2" width="620"></p>
-
 函数 $`U`$ 在 $`Q`$ 上调和，取值在 $`[0,1]`$ 内，并连续延拓到以下各段边界。
 
 - 在虚轴 $`x=0`$ 上，除原点外，$`U=0`$。
