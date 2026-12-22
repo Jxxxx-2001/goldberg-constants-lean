@@ -2,6 +2,7 @@ name: Lean verification
 
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
@@ -26,7 +27,5 @@ jobs:
           build-args: Goldberg
           use-mathlib-cache: "true"
           use-github-cache: "false"
-      - name: Check theorem statements
-        run: lake env lean verification/Target.lean
-      - name: Check axiom dependencies
-        run: lake env lean verification/AllAxioms.lean
+      - name: Check the four statements, proof dependencies and axioms
+        run: lake env lean verification/Check.lean

@@ -1,5 +1,5 @@
 name = "goldberg"
-version = "0.1.0"
+version = "1.0.0"
 defaultTargets = ["Goldberg"]
 # The project uses legacy Lean files alongside dependencies using the module system.
 allowNonModules = true
@@ -13,27 +13,6 @@ rev = "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
 name = "TauCeti"
 git = "https://github.com/TauCetiProject/TauCeti.git"
 rev = "ed6c0aa3acc0a3cb56901dc406167cdbad593f59"
-
-[[lean_lib]]
-name = "FirstAnnulusMatrix"
-
-[[lean_lib]]
-name = "FirstAnnulusPaths"
-
-[[lean_lib]]
-name = "ModularLambdaCovering"
-
-[[lean_lib]]
-name = "ModularLambdaCuspCover"
-
-[[lean_lib]]
-name = "ModularLambdaCuspLabels"
-
-[[lean_lib]]
-name = "ModularLambdaJ"
-
-[[lean_lib]]
-name = "ModularLambdaRatio"
 
 [[lean_lib]]
 name = "Goldberg"

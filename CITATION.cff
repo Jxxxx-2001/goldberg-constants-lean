@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite this Lean formalization and include the Git commit used for verification."
-title: "The Second Goldberg Constant"
+message: "Please cite the Lean formalization and include the version or commit used for verification."
+title: "The Second Goldberg Constant and Its Extremal Functions"
 type: software
 authors:
   - family-names: Ji
     given-names: Xiang
-    affiliation: "Intelligent Information Processing Laboratory, Beijing University of Posts and Telecommunications"
+version: "1.0.0"
 repository-code: "https://github.com/Jxxxx-2001/goldberg-constants-lean"
 license: Apache-2.0
